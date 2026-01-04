@@ -1,0 +1,6 @@
+# Created at 2026-01-02T22:20:54.276
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[[1;34mINFO[0;39m] SDK run started with id: 0fb8969d-49a0-48fd-9f61-75a4483333d3'.
+
+# Created at 2026-01-02T22:22:39.783
+Surefire is going to kill self fork JVM. The exit has elapsed 30 seconds after System.exit(0).
+
